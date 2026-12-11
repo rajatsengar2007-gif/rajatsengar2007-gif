@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hi there! 👋 I'm Rajat
 
-<!--
-**rajatsengar2007-gif/rajatsengar2007-gif** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🎓 BTech Student | Aspiring AI/ML Engineer
 
-Here are some ideas to get you started:
+I'm a student building a strong foundation in programming, problem-solving, and software development. I enjoy learning how technology works and turning ideas into practical projects.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 💻 What I'm working on
+- Strengthening my **C programming** fundamentals
+- Practicing programming problems and building small projects
+- Exploring electronics and hands-on development
+
+### 🌱 What I'm learning next
+- **Python** and data structures
+- **Artificial Intelligence & Machine Learning**
+- **Large Language Models (LLMs)**
+
+### 🛠️ Tech journey
+- **Currently using:** C (fundamentals)
+- **Learning next:** Python, Git & GitHub
+- **Interested in:** AI/ML, embedded systems, and software projects
+
+### 📂 Projects
+I'll add my learning projects here as I build and document them. Follow along with my progress!
+
+---
+
+> Learning step by step, building consistently, and improving with every project.
