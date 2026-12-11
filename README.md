@@ -20,7 +20,9 @@ I'm a student building a strong foundation in programming, problem-solving, and 
 - **Interested in:** AI/ML, embedded systems, and software projects
 
 ### 📂 Projects
-I'll add my learning projects here as I build and document them. Follow along with my progress!
+- [C Programming Journey](https://github.com/rajatsengar2007-gif/C-Programming-Journey) — beginner-friendly C examples, organized by topic, with explanations and run instructions.
+
+I'll add more projects here as I build and document them.
 
 ---
 
